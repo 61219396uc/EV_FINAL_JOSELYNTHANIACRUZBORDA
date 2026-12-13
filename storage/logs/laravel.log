@@ -1,0 +1,19 @@
+[2026-12-13 21:56:07] local.ERROR: include(/var/www/vendor/composer/../laravel/pail/src/PailServiceProvider.php): Failed to open stream: No such file or directory {"exception":"[object] (ErrorException(code: 0): include(/var/www/vendor/composer/../laravel/pail/src/PailServiceProvider.php): Failed to open stream: No such file or directory at /var/www/vendor/composer/ClassLoader.php:576)
+[stacktrace]
+#0 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(262): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError(2, 'include(/var/ww...', '/var/www/vendor...', 576)
+#1 /var/www/vendor/composer/ClassLoader.php(576): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->{closure:Illuminate\\Foundation\\Bootstrap\\HandleExceptions::forwardsTo():261}(2, 'include(/var/ww...', '/var/www/vendor...', 576)
+#2 /var/www/vendor/composer/ClassLoader.php(576): include('/var/www/vendor...')
+#3 /var/www/vendor/composer/ClassLoader.php(427): {closure:Composer\\Autoload\\ClassLoader::initializeIncludeClosure():575}('/var/www/vendor...')
+#4 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(962): Composer\\Autoload\\ClassLoader->loadClass('Laravel\\\\Pail\\\\Pa...')
+#5 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(894): Illuminate\\Foundation\\Application->resolveProvider('Laravel\\\\Pail\\\\Pa...')
+#6 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/ProviderRepository.php(72): Illuminate\\Foundation\\Application->register('Laravel\\\\Pail\\\\Pa...')
+#7 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(872): Illuminate\\Foundation\\ProviderRepository->load(Array)
+#8 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterProviders.php(36): Illuminate\\Foundation\\Application->registerConfiguredProviders()
+#9 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(349): Illuminate\\Foundation\\Bootstrap\\RegisterProviders->bootstrap(Object(Illuminate\\Foundation\\Application))
+#10 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(183): Illuminate\\Foundation\\Application->bootstrapWith(Array)
+#11 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(167): Illuminate\\Foundation\\Http\\Kernel->bootstrap()
+#12 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(141): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#13 /var/www/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1218): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#14 /var/www/public/index.php(20): Illuminate\\Foundation\\Application->handleRequest(Object(Illuminate\\Http\\Request))
+#15 {main}
+"} 
